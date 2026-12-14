@@ -59,7 +59,7 @@
 
 <p></p>
 
-The goal of this project is to translate The Sphinxcontrib Rust Documentation into multiple languages. Translations are contributed via the Crowdin platform, automatically synchronized with the GitHub repository, and can be previewed on GitHub Pages.
+The goal of this project is to translate *The Sphinxcontrib Rust Documentation* into multiple languages. Translations are contributed via the Crowdin platform, automatically synchronized with the GitHub repository, and can be previewed on GitHub Pages.
 
 > [!NOTE]
 > The translation is <strong>unofficial</strong> and <strong>community-driven</strong>. If you find any inaccuracies, always refer to the <a href="https://sphinxcontrib-rust.readthedocs.io/">official documentation</a> or the <a href="https://gitlab.com/munir0b0t/sphinxcontrib-rust">source repository</a> of the upstream project for the most reliable information.
