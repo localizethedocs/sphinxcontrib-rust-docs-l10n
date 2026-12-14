@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/module_directive.rst:10
 msgid "Implementation of the ``rust:module`` directive"
-msgstr ""
+msgstr "``rust:module`` 指示詞的實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/module_directive.rst:126
 #: ../../../docs/crates/sphinx-rustdocgen/directives/module_directive.rst:189
@@ -96,7 +96,7 @@ msgstr ""
 #: ../../../docs/crates/sphinx-rustdocgen/directives/module_directive.rst:179
 #: ../../../docs/crates/sphinx-rustdocgen/directives/module_directive.rst:276
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/module_directive.rst:195
 msgid "Create a file path for the module's source code and documentation."

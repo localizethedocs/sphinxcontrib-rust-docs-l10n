@@ -67,7 +67,7 @@ msgstr ""
 #: of sphinxcontrib_rust.CrateConfiguration:1
 #: ../../../docs/python/sphinxcontrib_rust/sphinxcontrib_rust.rst:18:<autosummary>:1
 msgid "Dataclass for the crate configuration."
-msgstr ""
+msgstr "軟體箱組態的資料類別。"
 
 #: ../../../../../.conda/lib/python3.15/site-packages/sphinxcontrib_rust/__init__.py:docstring
 #: of sphinxcontrib_rust.CrateConfiguration:3
@@ -128,7 +128,7 @@ msgstr ""
 #: ../../../../../.conda/lib/python3.15/site-packages/sphinxcontrib_rust/__init__.py:docstring
 #: of sphinxcontrib_rust.generate_docs:4
 msgid "The Sphinx application."
-msgstr ""
+msgstr "Sphinx 應用。"
 
 #: ../../../../../.conda/lib/python3.15/site-packages/sphinxcontrib_rust/__init__.py:docstring
 #: of sphinxcontrib_rust.generate_docs:5

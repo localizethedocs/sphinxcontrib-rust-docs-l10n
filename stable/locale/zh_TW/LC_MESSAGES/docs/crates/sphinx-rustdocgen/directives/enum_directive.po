@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/enum_directive.rst:10
 msgid "Implementation of the ``rust:enum`` directive"
-msgstr ""
+msgstr "``rust:enum`` 指示詞的實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/enum_directive.rst:82
 msgid "Structs and Unions"
@@ -63,7 +63,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/enum_directive.rst:149
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/enum_directive.rst:159
 msgid "Variables"

@@ -207,7 +207,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives.rst:241
 msgid "Enums"
-msgstr ""
+msgstr "列舉"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives.rst:247
 msgid "The Sphinx directives that are implemented by the Rust domain."
@@ -216,7 +216,7 @@ msgstr ""
 #: ../../../docs/crates/sphinx-rustdocgen/directives.rst:335
 #: ../../../docs/crates/sphinx-rustdocgen/directives.rst:562
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives.rst:351
 msgid "Add the content to the directive."

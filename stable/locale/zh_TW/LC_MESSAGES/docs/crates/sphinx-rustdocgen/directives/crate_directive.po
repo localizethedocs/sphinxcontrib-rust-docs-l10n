@@ -23,7 +23,7 @@ msgstr "``mod crate_directive``"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/crate_directive.rst:10
 msgid "Implementation of the ``rust:crate`` directive."
-msgstr ""
+msgstr "``rust:crate`` 指示詞的實作。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/crate_directive.rst:102
 msgid "Structs and Unions"
@@ -55,7 +55,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/crate_directive.rst:153
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/crate_directive.rst:163
 msgid "Variables"

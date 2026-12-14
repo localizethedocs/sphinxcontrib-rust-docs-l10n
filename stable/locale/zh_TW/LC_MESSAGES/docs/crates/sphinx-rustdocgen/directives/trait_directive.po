@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/trait_directive.rst:10
 msgid "Implementation of the ``rust:trait`` directive"
-msgstr ""
+msgstr "``rust:trait`` 指示詞的實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/trait_directive.rst:86
 msgid "Structs and Unions"
@@ -59,7 +59,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/trait_directive.rst:145
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/trait_directive.rst:155
 msgid "Variables"

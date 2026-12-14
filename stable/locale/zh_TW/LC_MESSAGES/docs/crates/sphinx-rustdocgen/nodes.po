@@ -158,7 +158,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/nodes.rst:337
 msgid "Enums"
-msgstr ""
+msgstr "列舉"
 
 #: ../../../docs/crates/sphinx-rustdocgen/nodes.rst:343
 msgid "Enum representing various docutils nodes for item signatures"

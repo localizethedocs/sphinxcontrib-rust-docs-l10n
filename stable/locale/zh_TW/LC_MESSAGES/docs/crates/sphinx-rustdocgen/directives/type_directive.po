@@ -23,7 +23,7 @@ msgstr "``mod type_directive``"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/type_directive.rst:10
 msgid "Implementation of the ``rust:type`` directive"
-msgstr ""
+msgstr "``rust:type`` 指示詞的實作。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/type_directive.rst:90
 msgid "Macros"
@@ -60,7 +60,7 @@ msgstr "指示詞的目錄。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/type_directive.rst:142
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/type_directive.rst:152
 msgid "Variables"

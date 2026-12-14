@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/use_directive.rst:73
 msgid "Enums"
-msgstr ""
+msgstr "列舉"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/use_directive.rst:79
 msgid "Options for the use directive."
@@ -48,7 +48,7 @@ msgstr "結構體與聯合體"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/use_directive.rst:170
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/use_directive.rst:180
 msgid "Variables"

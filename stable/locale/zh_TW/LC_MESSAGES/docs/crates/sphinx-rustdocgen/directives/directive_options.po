@@ -90,7 +90,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/directive_options.rst:168
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/directive_options.rst:184
 msgid ""

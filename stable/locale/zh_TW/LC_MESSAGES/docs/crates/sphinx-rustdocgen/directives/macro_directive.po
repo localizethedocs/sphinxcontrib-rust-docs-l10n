@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/macro_directive.rst:10
 msgid "Implementation of the ``rust:macro`` directive"
-msgstr ""
+msgstr "``rust:macro`` 指示詞的實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/macro_directive.rst:62
 msgid "Structs and Unions"
@@ -31,7 +31,7 @@ msgstr "結構體與聯合體"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/macro_directive.rst:100
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/macro_directive.rst:110
 msgid "Variables"
