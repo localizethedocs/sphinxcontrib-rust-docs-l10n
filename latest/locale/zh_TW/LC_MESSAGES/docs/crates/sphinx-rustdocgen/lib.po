@@ -71,7 +71,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/lib.rst:103
 msgid "The configuration for the crate."
-msgstr ""
+msgstr "軟體相的組態。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/lib.rst:107
 msgid "Structs and Unions"
@@ -114,7 +114,7 @@ msgstr ""
 #: ../../../docs/crates/sphinx-rustdocgen/lib.rst:175
 #: ../../../docs/crates/sphinx-rustdocgen/lib.rst:275
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/lib.rst:191
 msgid "Canonicalize the crate directory and return it."

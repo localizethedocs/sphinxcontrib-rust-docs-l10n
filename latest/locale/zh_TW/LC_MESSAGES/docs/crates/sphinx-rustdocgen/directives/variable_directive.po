@@ -23,7 +23,7 @@ msgstr "``mod variable_directive``"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/variable_directive.rst:10
 msgid "Implementation of the ``rust:variable`` directive"
-msgstr ""
+msgstr "``rust:variable`` 指示詞的實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/variable_directive.rst:94
 msgid "Macros"
@@ -61,7 +61,7 @@ msgstr "指示詞的目錄。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/variable_directive.rst:147
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/variable_directive.rst:157
 msgid "Variables"

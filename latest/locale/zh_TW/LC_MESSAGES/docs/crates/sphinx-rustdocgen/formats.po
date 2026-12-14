@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:10
 msgid "Module for handling the output formats supported."
-msgstr ""
+msgstr "處理支援輸出格式的模組。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:42
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:72
@@ -99,7 +99,7 @@ msgstr "回傳值："
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:55
 msgid "A string of length ``len`` composed entirely of ``ch``."
-msgstr ""
+msgstr "完全由 ``ch`` 組成，長度為 ``len`` 的字串。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:59
 msgid "Traits"
@@ -490,7 +490,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:453
 msgid "Enums"
-msgstr ""
+msgstr "列舉"
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:459
 msgid "Supported formats for the docstrings"
@@ -498,15 +498,15 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:467
 msgid "Markdown format"
-msgstr ""
+msgstr "Markdown 格式"
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:475
 msgid "reStructuredText format"
-msgstr ""
+msgstr "reStructuredText 格式"
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:479
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/formats.rst:496
 msgid "Acceptable text values for Md variant, case-insensitive."

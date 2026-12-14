@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/impl_directive.rst:10
 msgid "Implementation of the ``rust:impl`` directive"
-msgstr ""
+msgstr "``rust:impl`` 指示詞的實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/impl_directive.rst:94
 #: ../../../docs/crates/sphinx-rustdocgen/directives/impl_directive.rst:199
@@ -78,7 +78,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/impl_directive.rst:179
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/impl_directive.rst:189
 msgid "Variables"

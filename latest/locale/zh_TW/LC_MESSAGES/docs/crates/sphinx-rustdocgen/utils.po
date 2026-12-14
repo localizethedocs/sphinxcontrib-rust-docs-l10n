@@ -61,7 +61,7 @@ msgstr ""
 #: ../../../docs/crates/sphinx-rustdocgen/utils.rst:99
 #: ../../../docs/crates/sphinx-rustdocgen/utils.rst:150
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/utils.rst:115
 msgid "Get all the executable files in the crate."
@@ -77,11 +77,11 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/utils.rst:138
 msgid "The path to the file."
-msgstr ""
+msgstr "檔案的路徑。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/utils.rst:146
 msgid "The name of the item in the file."
-msgstr ""
+msgstr "檔案中項目的名稱。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/utils.rst:166
 msgid "Generate and return the AST for the file."

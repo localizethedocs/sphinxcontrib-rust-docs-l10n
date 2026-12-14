@@ -118,6 +118,9 @@ msgid ""
 "``conf.py``. With this, items can be linked simply with ```<target>``` even "
 "outside the docstrings."
 msgstr ""
+"類似 Markdown 的\\ :ref:`文件內 <intra-doc>`\\  連結行為可以透過在 Sphinx 的 "
+"``conf.py`` 中將 :rst:role:`rust:any` 設為 ``default_role`` 來啟用。如此一"
+"來，即使在 docstring 之外，也能只用 ``<target>`` 來連結項目。"
 
 #: ../../../docs/roles.rst:56
 msgid "Provided roles"

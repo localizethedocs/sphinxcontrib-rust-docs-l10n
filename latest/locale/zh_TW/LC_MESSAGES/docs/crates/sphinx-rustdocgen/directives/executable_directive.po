@@ -23,7 +23,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/executable_directive.rst:10
 msgid "Implementation of the ``rust:executable`` directive."
-msgstr ""
+msgstr "``rust:executable`` 指示詞的實作。"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/executable_directive.rst:86
 msgid "Structs and Unions"
@@ -42,7 +42,7 @@ msgstr ""
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/executable_directive.rst:101
 msgid "Implementations"
-msgstr ""
+msgstr "實作"
 
 #: ../../../docs/crates/sphinx-rustdocgen/directives/executable_directive.rst:111
 msgid "Variables"
