@@ -9,8 +9,6 @@ var CONFIG_OPTIONS = {
   CONFIG_VERSIONS: [
     ["latest",  "Development"],
     ["stable",  "Stable Release"],
-    ["1",       "Release 1.x"],
-    ["0",       "Release 0.x"],
   ],
   CONFIG_PROJECTS: [
     ["Index",   "https://projects.localizethedocs.org"],
