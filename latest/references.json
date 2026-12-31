@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-10-17 18:04:13 -0700",
-      "hash" : "4ffe5644af2be085cccd8c04375153662da8f270",
-      "title" : "Update to syn 3.0 and cargo_toml 1.0"
+      "date" : "2026-12-14 17:59:29 -0800",
+      "hash" : "9699757779df0acef81078ea108812596c70cd74",
+      "title" : "Fix incomplete sentence and typo in the docs"
     }
   },
   "type" : "branch",
